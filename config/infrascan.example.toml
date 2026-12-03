@@ -1,0 +1,4 @@
+# Reserved for future implementation; not loaded by v0.0.1.
+[collection]
+timeout_seconds = 10
+collect_restricted_data = false
